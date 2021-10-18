@@ -89,10 +89,18 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+[The database first approach builds data models that include classes and properties that communicate with existing databases
+
+The model first approach builds models by implementing the Entity Framework and after that process has been completed the model will manufacture
+a database 
+
+The code first approach allows users to code classes and properties that trace to already generated columns and tables. ]
+
+The code first approach differs from model and database as it is the only one between the three that does not use entity framework,
+
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+[Code First]
