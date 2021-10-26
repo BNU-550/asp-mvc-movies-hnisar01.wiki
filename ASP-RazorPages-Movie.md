@@ -16,7 +16,8 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+![Added 3 Movies](https://github.com/BNU-550/asp-mvc-movies-hnisar01/blob/master/wwwroot/images/add%203%20movies.JPG)
 
  
 ## Task 2 MVC Movies (8 Marks)
